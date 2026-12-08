@@ -1,0 +1,287 @@
+{
+  "title": "Gestione della manutenzione del verde pubblico",
+  "description": "Raccolta, assegnazione e monitoraggio degli interventi su parchi e aree verdi, organizzati per priorità e quartiere.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "richieste-intervento",
+      "title": "Richieste di intervento",
+      "description": "Bacheca delle segnalazioni e degli interventi di manutenzione, raggruppati per stato.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "12"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "3"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Codice",
+        "Area verde",
+        "Quartiere",
+        "Intervento",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "VER-061",
+          "Parco delle Lanterne",
+          "Vela Alta",
+          "Potatura alberi",
+          "Alta",
+          "Da valutare"
+        ],
+        [
+          "VER-062",
+          "Giardino delle Nubi",
+          "Lumo Est",
+          "Ripristino irrigazione",
+          "Media",
+          "Pianificato"
+        ],
+        [
+          "VER-063",
+          "Viale dei Gelsi",
+          "Vela Alta",
+          "Rimozione ramo caduto",
+          "Alta",
+          "In lavorazione"
+        ],
+        [
+          "VER-064",
+          "Orto dei Sussurri",
+          "Nubi Centro",
+          "Sfalcio erba",
+          "Bassa",
+          "Completato"
+        ],
+        [
+          "VER-065",
+          "Prato delle Comete",
+          "Lumo Ovest",
+          "Riparazione panchina",
+          "Media",
+          "Da valutare"
+        ],
+        [
+          "VER-066",
+          "Bosco delle Vele",
+          "Nubi Centro",
+          "Controllo alberature",
+          "Media",
+          "Pianificato"
+        ],
+        [
+          "VER-067",
+          "Piazza dei Tigli",
+          "Lumo Est",
+          "Potatura siepi",
+          "Bassa",
+          "In lavorazione"
+        ],
+        [
+          "VER-068",
+          "Parco delle Lanterne",
+          "Vela Alta",
+          "Verifica gioco danneggiato",
+          "Alta",
+          "Da valutare"
+        ]
+      ],
+      "form": [
+        "Codice",
+        "Area verde",
+        "Quartiere",
+        "Intervento",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "pianificazione-interventi",
+      "title": "Pianificazione degli interventi",
+      "description": "Interventi assegnati alle squadre e programmati per la lavorazione.",
+      "metrics": [
+        {
+          "label": "Interventi pianificati",
+          "value": "4"
+        },
+        {
+          "label": "Squadre disponibili",
+          "value": "2"
+        },
+        {
+          "label": "Interventi completati",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Codice",
+        "Area verde",
+        "Quartiere",
+        "Intervento",
+        "Squadra",
+        "Data prevista",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "VER-062",
+          "Giardino delle Nubi",
+          "Lumo Est",
+          "Ripristino irrigazione",
+          "Squadra Rugiada",
+          "18/06/2026",
+          "Pianificato"
+        ],
+        [
+          "VER-063",
+          "Viale dei Gelsi",
+          "Vela Alta",
+          "Rimozione ramo caduto",
+          "Squadra Fronda",
+          "17/06/2026",
+          "In lavorazione"
+        ],
+        [
+          "VER-066",
+          "Bosco delle Vele",
+          "Nubi Centro",
+          "Controllo alberature",
+          "Squadra Fronda",
+          "19/06/2026",
+          "Pianificato"
+        ],
+        [
+          "VER-067",
+          "Piazza dei Tigli",
+          "Lumo Est",
+          "Potatura siepi",
+          "Squadra Rugiada",
+          "17/06/2026",
+          "In lavorazione"
+        ],
+        [
+          "VER-069",
+          "Prato delle Comete",
+          "Lumo Ovest",
+          "Sfalcio erba",
+          "Squadra Rugiada",
+          "16/06/2026",
+          "Completato"
+        ],
+        [
+          "VER-070",
+          "Orto dei Sussurri",
+          "Nubi Centro",
+          "Riparazione irrigazione",
+          "Squadra Fronda",
+          "16/06/2026",
+          "Completato"
+        ]
+      ],
+      "form": [
+        "Codice",
+        "Area verde",
+        "Quartiere",
+        "Intervento",
+        "Squadra",
+        "Data prevista",
+        "Stato"
+      ]
+    },
+    {
+      "id": "priorita-quartieri",
+      "title": "Priorità per quartiere",
+      "description": "Riepilogo delle segnalazioni da valutare, con urgenza e area di provenienza.",
+      "metrics": [
+        {
+          "label": "Quartieri coinvolti",
+          "value": "4"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "3"
+        },
+        {
+          "label": "Da valutare",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Codice",
+        "Quartiere",
+        "Area verde",
+        "Intervento",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "VER-061",
+          "Vela Alta",
+          "Parco delle Lanterne",
+          "Potatura alberi",
+          "Alta",
+          "Da valutare"
+        ],
+        [
+          "VER-065",
+          "Lumo Ovest",
+          "Prato delle Comete",
+          "Riparazione panchina",
+          "Media",
+          "Da valutare"
+        ],
+        [
+          "VER-068",
+          "Vela Alta",
+          "Parco delle Lanterne",
+          "Verifica gioco danneggiato",
+          "Alta",
+          "Da valutare"
+        ],
+        [
+          "VER-071",
+          "Nubi Centro",
+          "Giardino delle Nubi",
+          "Controllo irrigazione",
+          "Bassa",
+          "Pianificato"
+        ],
+        [
+          "VER-072",
+          "Lumo Est",
+          "Piazza dei Tigli",
+          "Rimozione ceppo",
+          "Media",
+          "Da valutare"
+        ],
+        [
+          "VER-073",
+          "Nubi Centro",
+          "Bosco delle Vele",
+          "Verifica ramo instabile",
+          "Alta",
+          "In lavorazione"
+        ]
+      ],
+      "form": [
+        "Codice",
+        "Quartiere",
+        "Area verde",
+        "Intervento",
+        "Priorità",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "bacheca"
+}
